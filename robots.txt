@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://proplumberusa.site/sitemap.xml
+Sitemap: https://emergencyplumberpros.help/sitemap.xml
